@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="default">
+    <include><uri>model://ground_plane</uri></include>
+    <include><uri>model://sun</uri></include>
+    <!-- Visual reference markers corresponding to the default waypoints -->
+    <model name="waypoint_1"><pose>2 0 0.01 0 0 0</pose>
+      <link name="link"><visual name="vis"><geometry><cylinder><radius>0.2</radius><length>0.02</length></cylinder></geometry><material><ambient>1 0 0 1</ambient></material></visual></link>
+    </model>
+    <model name="waypoint_2"><pose>2 -2 0.01 0 0 0</pose>
+      <link name="link"><visual name="vis"><geometry><cylinder><radius>0.2</radius><length>0.02</length></cylinder></geometry><material><ambient>0 1 0 1</ambient></material></visual></link>
+    </model>
+    <model name="waypoint_3"><pose>0 -2 0.01 0 0 0</pose>
+      <link name="link"><visual name="vis"><geometry><cylinder><radius>0.2</radius><length>0.02</length></cylinder></geometry><material><ambient>0 0 1 1</ambient></material></visual></link>
+    </model>
+  </world>
+</sdf>

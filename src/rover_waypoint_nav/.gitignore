@@ -1,0 +1,18 @@
+# ROS 2 auto-generated directories
+build/
+install/
+log/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Core ROS 2 artifacts
+*.egg-info/
+.eggs/
+
+# IDE files
+.vscode/
+.idea/
